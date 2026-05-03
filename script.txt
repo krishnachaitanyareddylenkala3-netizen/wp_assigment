@@ -1,0 +1,23 @@
+function login() {
+  console.log("LOGIN BUTTON CLICKED");
+
+  const email = document.getElementById("email").value;
+  const password = document.getElementById("password").value;
+
+  fetch("/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email, password })
+  })
+  .then(res => res.json())
+  .then(data => {
+    console.log("LOGIN RESPONSE:", data);
+
+    if (data.success) {
+      document.getElementById("loginBox").style.display = "none";
+      document.getElementById("main").style.display = "block";
+    } else {
+      alert("Invalid login");
+    }
+  });
+}

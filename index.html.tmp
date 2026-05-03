@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Research Wiki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR (COMMON UI) -->
+<div class="topbar">
+  <div class="logo" onclick="window.location.href='/'">
+    WikiLite
+  </div>
+</div>
+
+<!-- LOGIN BOX -->
+<div id="loginBox">
+  <h2>Student Wiki Login</h2>
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="main" style="display:none;">
+
+  <!-- IMAGE BOX (FIXED) -->
+  <div class="infobox">
+    <img src="/b1c23767dee910b50f13b8eece21db01.webp">
+    <p><b>Research Wiki Project</b></p>
+  </div>
+
+  <h1>Research Topics</h1>
+
+  <!-- SEARCH -->
+  <input id="searchBox" placeholder="Search topics..." onkeyup="searchTopics()">
+
+  <div id="topicsContainer"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
