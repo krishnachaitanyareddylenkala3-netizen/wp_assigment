@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Research Wiki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR (COMMON UI) -->
+<div class="topbar">
+  <div class="logo" onclick="window.location.href='/about'">
+    WikiLite
+  </div>
+</div>
+
+<!-- LOGIN BOX -->
+<div id="loginBox">
+  <h2>Research Wiki Login</h2>
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+
+  <p>
+    Don't have an account?
+    <a href="#" onclick="showSignup()">Sign Up</a>
+  </p>
+</div>
+ <!-- SIGNUP BOX -->
+<div id="signupBox" style="display:none;">
+  <h2>Create Account</h2>
+
+  <input id="newEmail" placeholder="Email">
+  <input id="newPassword" type="password" placeholder="Password">
+  <input id="confirmPassword" type="password" placeholder="Confirm Password">
+
+  <button onclick="signup()">Sign Up</button>
+
+  <p>
+    Already have an account?
+    <a href="#" onclick="showLogin()">Login</a>
+  </p>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="main" style="display:none;">
+
+  <!-- TOP BAR WITH USER INFO & LOGOUT -->
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding: 15px 20px; background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); border-radius: 12px; border: 1px solid #e1e5e9;">
+    <div>
+      <span style="font-weight: 600; color: #2c3e50;">Welcome, <span id="userDisplay"></span></span>
+    </div>
+    <button onclick="logout()" style="padding: 8px 16px; background: #e74c3c; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">Logout</button>
+  </div>
+
+  <!-- IMAGE BOX (FIXED) -->
+  <div class="infobox">
+    <img src="/b1c23767dee910b50f13b8eece21db01.webp">
+    <p><b>Research Wiki Project</b></p>
+  </div>
+
+  <h1>Research Topics</h1>
+
+  <!-- SEARCH -->
+  <input id="searchBox" placeholder="Search topics by title or domain..." onkeyup="searchTopics()" style="width: 100%; max-width: 600px; padding: 12px; margin: 20px 0; border: 2px solid #e1e5e9; border-radius: 8px; font-size: 16px; transition: border-color 0.3s ease;">
+
+  <div id="topicsContainer"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

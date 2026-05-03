@@ -1,0 +1,238 @@
+[
+  {
+    "id": 1,
+    "title": "Artificial Intelligence & Computing",
+    "domain": "CSE",
+    "short": "One of the fastest-growing domains across industries",
+    "detail": "Artificial Intelligence & Computing encompasses the development and application of intelligent systems that can learn, reason, and adapt. This field is transforming industries from healthcare to finance, with rapid advancements in machine learning and neural networks.",
+    "subtopics": [
+      "Generative AI (LLMs, multimodal AI)",
+      "Human–AI collaboration & alignment",
+      "Explainable AI (XAI)",
+      "AI in education & healthcare",
+      "Knowledge graphs & reasoning systems",
+      "Edge AI & embedded intelligence",
+      "AI ethics, bias, and governance",
+      "Autonomous systems (self-driving, drones)"
+    ],
+    "status": "Active",
+    "rewards": {
+      "subtopic_rewards": {
+        "Explainable AI (XAI)": ",000 + research collaboration",
+        "AI ethics, bias, and governance": ",000 + policy advisory role"
+      }
+    }
+  },
+  {
+    "id": 2,
+    "title": "Biotechnology & Life Sciences",
+    "domain": "BIO",
+    "short": "Driven by gene therapy, disease research, and synthetic biology",
+    "detail": "Biotechnology & Life Sciences focuses on using biological systems and organisms to develop new technologies and products. This includes genetic engineering, drug development, and synthetic biology approaches to solve complex biological challenges.",
+    "subtopics": [
+      "Gene editing (CRISPR-based therapies)",
+      "Personalized medicine & genomics",
+      "Synthetic biology (engineered organisms)",
+      "Immunotherapy & vaccine development",
+      "Neurodegenerative diseases (ALS, dementia)",
+      "Bioinformatics & computational biology",
+      "Regenerative medicine & stem cells"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "title": "Neuroscience & Cognitive Science",
+    "domain": "NEURO",
+    "short": "Expanding into human cognition and brain-tech interfaces",
+    "detail": "Neuroscience & Cognitive Science explores the principles of neural systems and cognitive processes. This interdisciplinary field combines biology, psychology, and computer science to understand brain function and develop brain-machine interfaces.",
+    "subtopics": [
+      "Brain-computer interfaces (BCI)",
+      "Consciousness & cognition studies",
+      "Neuroimaging (fMRI, EEG analysis)",
+      "Cognitive development & behavior",
+      "Psychophysiology & sensory processing",
+      "Neural prosthetics & brain stimulation"
+    ],
+    "status": "Active",
+    "rewards": {
+      "subtopic_rewards": {
+        "Consciousness & cognition studies": ",000 + neuroscience fellowship",
+        "Brain-computer interfaces (BCI)": ",000 + clinical trial opportunity"
+      }
+    }
+  },
+  {
+    "id": 4,
+    "title": "Quantum Science & Physics",
+    "domain": "PHYS",
+    "short": "Next-gen computing + fundamental physics breakthroughs",
+    "detail": "Quantum Science & Physics investigates the fundamental laws of nature at the quantum level. This includes quantum computing, cryptography, and exploring phenomena like dark matter and particle physics beyond the Standard Model.",
+    "subtopics": [
+      "Quantum computing algorithms",
+      "Quantum cryptography",
+      "Quantum communication networks",
+      "Particle physics (beyond Standard Model)",
+      "Dark matter & cosmology",
+      "Quantum sensing & magnetometers"
+    ],
+    "status": "Active",
+    "rewards": {
+      "subtopic_rewards": {
+        "Dark matter & cosmology": ",000 + Nobel consideration",
+        "Quantum sensing & magnetometers": ",000 + lab access"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "title": "Energy & Environmental Science",
+    "domain": "ENVI",
+    "short": "Critical for sustainability and climate response",
+    "detail": "Energy & Environmental Science addresses the urgent need for sustainable energy solutions and environmental protection. This field focuses on renewable energy, climate modeling, and technologies to mitigate environmental impact.",
+    "subtopics": [
+      "Renewable energy (solar, wind, hybrid systems)",
+      "Energy storage (next-gen batteries)",
+      "Nuclear fusion research",
+      "Smart grids & energy optimization",
+      "Climate modeling & mitigation",
+      "Carbon capture & sequestration"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 6,
+    "title": "Robotics & Autonomous Systems",
+    "domain": "CSE",
+    "short": "Advancing automation and human-robot collaboration",
+    "detail": "Robotics & Autonomous Systems develops intelligent machines that can operate independently or with minimal human intervention. This includes humanoid robots, autonomous vehicles, and swarm robotics for various applications.",
+    "subtopics": [
+      "Humanoid robots",
+      "Swarm robotics",
+      "Industrial automation (Industry 5.0)",
+      "Human-robot interaction",
+      "Autonomous drones & vehicles",
+      "Soft robotics & bio-inspired machines"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 7,
+    "title": "Materials Science & Nanotechnology",
+    "domain": "MAT",
+    "short": "Engineering materials at the atomic and molecular scale",
+    "detail": "Materials Science & Nanotechnology studies the properties and applications of materials at nanoscale. This includes developing new materials with unique properties for applications in electronics, medicine, and energy.",
+    "subtopics": [
+      "Nanomaterials & graphene applications",
+      "Smart materials (self-healing, adaptive)",
+      "Metamaterials (e.g., invisible antennas)",
+      "3D-printed materials",
+      "Energy-efficient materials"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 8,
+    "title": "Cybersecurity & Cryptography",
+    "domain": "CSE",
+    "short": "Protecting digital systems and information",
+    "detail": "Cybersecurity & Cryptography focuses on protecting computer systems, networks, and data from digital attacks. This includes developing secure communication protocols, encryption methods, and defense strategies against cyber threats.",
+    "subtopics": [
+      "Post-quantum cryptography",
+      "AI-driven cyber defense",
+      "Privacy-preserving computation",
+      "Blockchain & decentralized systems",
+      "Secure IoT systems",
+      "Digital identity systems"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 9,
+    "title": "Space Science & Aerospace",
+    "domain": "AER",
+    "short": "Exploring space and advancing aerospace technologies",
+    "detail": "Space Science & Aerospace encompasses the study of space, planetary systems, and the development of technologies for space exploration. This includes satellite technology, space missions, and understanding the universe.",
+    "subtopics": [
+      "Space exploration & lunar missions",
+      "Reusable rockets",
+      "Space economy & governance",
+      "Astrobiology (life beyond Earth)",
+      "Satellite networks & communication",
+      "Cosmology & universe expansion"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 10,
+    "title": "Agriculture & Food Technology",
+    "domain": "AGRI",
+    "short": "Innovating food production and sustainable agriculture",
+    "detail": "Agriculture & Food Technology develops advanced methods for food production, crop management, and sustainable farming practices. This includes precision agriculture, vertical farming, and alternative food sources.",
+    "subtopics": [
+      "Smart agriculture (AI + IoT farming)",
+      "Vertical farming & urban agriculture",
+      "Climate-resilient crops",
+      "Precision agriculture",
+      "Lab-grown meat & alternative proteins"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 11,
+    "title": "Healthcare & Medical Technology",
+    "domain": "MED",
+    "short": "Advancing medical care through technology",
+    "detail": "Healthcare & Medical Technology integrates technology into medical practice to improve diagnosis, treatment, and patient care. This includes telemedicine, AI diagnostics, and wearable health monitoring devices.",
+    "subtopics": [
+      "Digital health & telemedicine",
+      "Wearable health monitoring",
+      "AI diagnostics",
+      "Drug discovery acceleration",
+      "Mental health technologies",
+      "Pandemic prediction systems"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 12,
+    "title": "Social Sciences & Interdisciplinary Fields",
+    "domain": "SOC",
+    "short": "Understanding human behavior and societal impacts of technology",
+    "detail": "Social Sciences & Interdisciplinary Fields examines the societal implications of technological advancements. This includes ethics, privacy, human-technology interaction, and the governance of emerging technologies.",
+    "subtopics": [
+      "Tech ethics & governance",
+      "Digital privacy & surveillance",
+      "Human–technology interaction",
+      "Global migration & AI borders",
+      "Education innovation (AI classrooms)",
+      "Public trust in technology"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 13,
+    "title": "Engineering & Emerging Tech Systems",
+    "domain": "ENG",
+    "short": "Integrating emerging technologies into engineering systems",
+    "detail": "Engineering & Emerging Tech Systems focuses on applying new technologies to solve engineering challenges. This includes digital twins, IoT ecosystems, and human-centric automation for Industry 5.0.",
+    "subtopics": [
+      "Digital twins",
+      "IoT ecosystems & smart cities",
+      "Industry 5.0 (human-centric automation)",
+      "6G communication systems",
+      "Embedded systems & sensors"
+    ],
+    "status": "Pending",
+    "rewards": {
+      "topic_reward": ",000 research grant + co-authorship",
+      "subtopic_rewards": {
+        "Digital twins": ",000 + publication opportunity",
+        "IoT ecosystems & smart cities": ",000 + patent rights",
+        "Industry 5.0 (human-centric automation)": ",000 + industry partnership",
+        "6G communication systems": ",000 + PhD position",
+        "Embedded systems & sensors": ",000 + startup funding"
+      }
+    }
+  }
+]
